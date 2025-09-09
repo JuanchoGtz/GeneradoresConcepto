@@ -1,0 +1,139 @@
+/* Reset CSS básico para evitar estilos predefinidos */
+
+
+/* Estilo general del body */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+/* Contenedor principal */
+.container {
+    min-height: 100vh;
+    display: grid;
+    place-items: center; /* centra en ambos ejes */
+}
+/* Contenedor del formulario */
+.form {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px;
+    width: 550px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+/* Estilo del encabezado */
+header h1 {
+    font-size: 2rem;
+    color: #6d3167;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Estilo de los formularios */
+form {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+form label {
+    font-size: 1.1rem;
+    color: #6d3167;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #023c4a;
+}
+
+/* Botón de enviar */
+.btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #023c4a;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #6d3167;
+}
+
+/* Botón de regreso */
+.back-btn {
+    margin-top: 20px;
+    display: inline-block;
+    background-color: #6d3167;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-btn:hover {
+    background-color: #023c4a;
+}
+
+/* Mensajes de éxito y error */
+.success {
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Ajustes responsivos para dispositivos pequeños */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
+
+    .back-btn {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
+}
+.link {
+    display: block;
+    margin-top: 10px;
+    color: #023c4a;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: #6d3167;
+}
